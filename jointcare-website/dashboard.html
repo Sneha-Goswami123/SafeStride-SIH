@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAFESTRIDE Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="icon" type="image/JPG" href="assets\images\logo.jpg">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+           <div class="logo">
+                <img src="assets/images/logo.JPG" alt="SAFESTRIDE Logo">
+                <h1>SAFESTRIDE Dashboard</h1> 
+            </div>
+            <a href="index.html" class="back-link">Back to Home</a>
+        </header>
+
+        <main class="dashboard-main">
+            <section class="summary-cards">
+                <div class="card card-angle">
+                    <div class="card-icon"><i class='bx bx-ruler'></i></div>
+                    <div class="card-content">
+                        <p>Joint Angle</p>
+                        <span>35°</span>
+                    </div>
+                </div>
+                <div class="card card-temp">
+                    <div class="card-icon"><i class='bx bxs-thermometer'></i></div>
+                    <div class="card-content">
+                        <p>Temperature</p>
+                        <span>36.8°C</span>
+                    </div>
+                </div>
+                <div class="card card-stress">
+                    <div class="card-icon"><i class='bx bx-line-chart-down'></i></div>
+                    <div class="card-content">
+                        <p>Stress Level</p>
+                        <span>Comming Soon</span>
+                    </div>
+                </div>
+                <div class="card card-recs">
+                    <div class="card-icon"><i class='bx bx-bulb'></i></div>
+                    <div class="card-content">
+                        <p>Recommendations</p>
+                        <span>Stretch your knee and take breaks every hour.</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="sensor-trends">
+                <h2>Sensor Trends</h2>
+                <!-- Ground Angle Chart -->
+<!-- Ground Angle Chart (last 10 values) -->
+<iframe width="450" height="260" style="border: 1px solid #cccccc;" 
+        src="https://thingspeak.com/channels/3072708/charts/1?bgcolor=%23ffffff&color=%23d62020&dynamic=true&results=10">
+</iframe>
+
+<!-- Temperature Chart (last 10 values) -->
+<iframe width="450" height="260" style="border: 1px solid #cccccc;" 
+        src="https://thingspeak.com/channels/3072708/charts/3?bgcolor=%23ffffff&color=%23ff9900&dynamic=true&results=10">
+</iframe>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/dashboard.js"></script>
+                </div>
+            </section>
+
+            <section class="tip-of-the-day">
+                <i class='bx bxs-info-circle'></i>
+                <p><strong>Tip of the Day:</strong> Maintain proper posture while walking and avoid sudden knee movements.</p>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

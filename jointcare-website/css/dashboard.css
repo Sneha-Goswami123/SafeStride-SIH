@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --bg-color: #f4f7fa;
+    --card-bg: #ffffff;
+    --text-color: #333;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    
+    --color-angle: #5a8dee;
+    --color-stress: #ff9f43;
+    --color-temp: #28c76f;
+    --color-recs: #a367e7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* --- Header --- */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.dashboard-header .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #444;
+}
+
+.dashboard-header .logo i {
+    font-size: 2rem;
+}
+
+.dashboard-header h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.back-link {
+    text-decoration: none;
+    color: var(--color-angle);
+    font-weight: 500;
+}
+
+/* --- Summary Cards --- */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 25px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: var(--shadow);
+    color: #fff;
+}
+
+.card-icon {
+    font-size: 2.5rem;
+}
+
+.card-content p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.card-content span {
+    font-size: 1.5rem;
+    font-weight: 600;
+    display: block;
+}
+
+.card.card-angle { background-color: var(--color-angle); }
+.card.card-stress { background-color: var(--color-stress); }
+.card.card-temp { background-color: var(--color-temp); }
+.card.card-recs { background-color: var(--color-recs); }
+
+.card-recs .card-content span {
+    font-size: 0.9rem;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+/* --- Sensor Trends Chart --- */
+.sensor-trends {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+}
+
+.sensor-trends h2 {
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 1.4rem;
+}
+
+.chart-container {
+    position: relative;
+    height: 350px;
+}
+
+/* --- Tip of the Day --- */
+.tip-of-the-day {
+    background-color: #e6f3ff;
+    border: 1px solid #cce4ff;
+    color: #004085;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.tip-of-the-day i {
+    font-size: 1.8rem;
+}
